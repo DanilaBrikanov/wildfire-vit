@@ -1,0 +1,21 @@
+# данные и артефакты (не пушим)
+data_raw/
+data/
+runs/
+*.pth
+*.ckpt
+
+# ноутбуки/питон
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# секреты/служебные
+.kaggle/
+.env
+.DS_Store
+.vscode/
+.idea/
+
+# прочее кэш/временное
+*.tmp

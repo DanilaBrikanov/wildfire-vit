@@ -1,0 +1,19 @@
+name: wildfire-vit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - jupyterlab
+  - ipykernel
+  - pip:
+      - torch
+      - torchvision
+      - timm
+      - albumentations
+      - opencv-python
+      - scikit-learn
+      - matplotlib
+      - tqdm
+      - kaggle
+      - pillow

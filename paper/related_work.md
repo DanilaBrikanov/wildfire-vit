@@ -1,0 +1,1 @@
+«Для классификации изображений используем ViT [@dosovitskiy2020vit]; датасет — The Wildfire Dataset [@elmadafri_wildfire_dataset].»
